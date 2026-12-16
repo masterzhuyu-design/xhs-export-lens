@@ -1,0 +1,10 @@
+[
+  ".gitattributes",
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "examples/sample.csv",
+  "release.json",
+  "scripts/analyze-xhs-account-export.py",
+  "tests/test_xhs_account_export.py"
+]
